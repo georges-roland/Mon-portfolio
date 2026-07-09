@@ -3,8 +3,8 @@
    ========================================================================== */
 :root {
     /* Colors - Clean & Neutral */
-    --bg-dark: #c2bdbd70;         /* Very clean deep slate */
-    --bg-card: #151F32;         /* Slightly lighter slate for cards */
+    --bg-dark: #202E4A;         /* Very clean deep slate */
+    --bg-card: #151f32a6;         /* Slightly lighter slate for cards */
     --border-color: #202E4A;    /* Clean, quiet borders */
     
     --primary: #3B82F6;         /* Minimal blue */
