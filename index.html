@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio professionnel de Epole Ewane Georges Roland, Étudiant en Informatique & Développeur Full Stack Junior. Passionné par l'IA et le développement Web & Mobile. En recherche de stage.">
+    <meta name="keywords" content="Epole Ewane Georges Roland, Développeur Full Stack, Stage Informatique, Développeur Junior, IA, Web, Mobile, Cameroun, Yaoundé, React Native, Node.js">
+    <meta name="author" content="Epole Ewane Georges Roland">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://georges-roland.github.io/">
+    <meta property="og:title" content="Epole Ewane Georges Roland | Développeur Full Stack Junior">
+    <meta property="og:description" content="Portfolio de Georges Roland, développeur passionné par l'IA et les applications web & mobiles, actuellement à la recherche d'un stage.">
+    <meta property="og:image" content="assets/profile_photo.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Epole Ewane Georges Roland | Développeur Full Stack Junior">
+    <meta property="twitter:description" content="Portfolio de Georges Roland, développeur passionné par l'IA et les applications web & mobiles, actuellement à la recherche d'un stage.">
+
+    <title>Epole Ewane Georges Roland | Portfolio Développeur</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Styles CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Grid Background Decoration -->
+    <div class="grid-overlay"></div>
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+
+    <!-- Header / Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-dot"></span> Georges Roland
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#about" class="nav-link">À propos</a>
+                <a href="#skills" class="nav-link">Compétences</a>
+                <a href="#projects" class="nav-link">Projets</a>
+                <a href="#formation" class="nav-link">Formation</a>
+                <a href="#internship" class="nav-link">Recherche Stage</a>
+                <a href="#contact" class="nav-btn-link"><span class="btn-glow-container"><button class="btn btn-nav">Me Contacter</button></span></a>
+            </nav>
+
+            <button class="mobile-nav-toggle" aria-label="Ouvrir le menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="4" y1="12" x2="20" y2="12" class="line-top"></line>
+                    <line x1="4" y1="6" x2="20" y2="6" class="line-mid"></line>
+                    <line x1="4" y1="18" x2="20" y2="18" class="line-bot"></line>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer">
+        <nav class="mobile-nav-links">
+            <a href="#about" class="mobile-link">À propos</a>
+            <a href="#skills" class="mobile-link">Compétences</a>
+            <a href="#projects" class="mobile-link">Projets</a>
+            <a href="#formation" class="mobile-link">Formation</a>
+            <a href="#internship" class="mobile-link">Recherche Stage</a>
+            <a href="#contact" class="mobile-link mobile-btn-contact">Me Contacter</a>
+        </nav>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-container container">
+                <div class="hero-content">
+                    <div class="status-badge scroll-reveal">
+                        <span class="status-dot pulsing"></span>
+                        <span class="status-text">Disponible pour un stage</span>
+                    </div>
+                    
+                    <h1 class="hero-title scroll-reveal">
+                        Bonjour, je suis <span class="gradient-text">Epole Ewane Georges Roland</span>
+                    </h1>
+                    
+                    <p class="hero-subtitle scroll-reveal">
+                        Étudiant en Informatique <span class="separator">|</span> Développeur Full Stack Junior <span class="separator">|</span> Passionné par l'IA et les Applications Web & Mobile
+                    </p>
+                    
+                    <p class="hero-description scroll-reveal">
+                        Concepteur d'applications modernes axées sur l'expérience utilisateur et la résolution de problèmes par le numérique.
+                    </p>
+                    
+                    <div class="hero-actions scroll-reveal">
+                        <a href="#internship" class="btn btn-primary">
+                            <span>Voir le Stage</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">Me Contacter</a>
+                    </div>
+                </div>
+
+                <div class="hero-visual scroll-reveal">
+                    <div class="profile-container">
+                        <div class="profile-glow"></div>
+                        <div class="profile-border">
+                            <img src="assets/profile_photo.jpg" alt="Photo de profil d'Epole Ewane Georges Roland" class="profile-img" onerror="this.src='assets/profile_avatar.svg'">
+                        </div>
+                        
+                        <!-- Floating Tech Badges -->
+                        <div class="floating-badge badge-1">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/><path d="M12 6c-3.31 0-6 2.69-6 6s2.69 6 6 6 6-2.69 6-6-2.69-6-6-6zm0 10c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4z"/></svg>
+                            <span>React Native</span>
+                        </div>
+                        <div class="floating-badge badge-2">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                            <span>Full Stack</span>
+                        </div>
+                        <div class="floating-badge badge-3">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                            <span>IA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <a href="#about" aria-label="Scroll Down">
+                    <span class="mouse">
+                        <span class="wheel"></span>
+                    </span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <h2 class="section-title">À propos de moi</h2>
+                    <div class="section-underline"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-card main-bio scroll-reveal">
+                        <div class="card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                        </div>
+                        <h3>Mon Profil</h3>
+                        <p>
+                            Je suis étudiant en <strong>Bachelor 2 en informatique à KEYCE Informatique et IA</strong>, passionné par le développement web, mobile et l'intelligence artificielle. Je recherche un stage afin de mettre en pratique mes connaissances, développer mes compétences techniques et contribuer à des projets innovants.
+                        </p>
+                        <p>
+                            J'aime concevoir des applications modernes avec une excellente expérience utilisateur et résoudre des problèmes concrets grâce aux technologies numériques.
+                        </p>
+                    </div>
+
+                    <div class="about-card objective scroll-reveal">
+                        <div class="card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
+                        </div>
+                        <h3>Objectif Professionnel</h3>
+                        <p>
+                            Obtenir un stage dans une entreprise innovante où je pourrai participer à des projets réels, apprendre auprès d'une équipe expérimentée et évoluer en tant que développeur logiciel de talent.
+                        </p>
+                        <div class="objective-highlight">
+                            <span class="accent-color">Prêt à relever de nouveaux défis dès aujourd'hui.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills Sub-section -->
+                <div class="soft-skills-container section-margin">
+                    <h3 class="subsection-title scroll-reveal">Qualités professionnelles (Soft Skills)</h3>
+                    <div class="soft-skills-grid">
+                        <div class="soft-skill-tag scroll-reveal">
+                            <span class="skill-dot"></span> Esprit d'équipe
+                        </div>
+                        <div class="soft-skill-tag scroll-reveal">
+                            <span class="skill-dot"></span> Adaptabilité
+                        </div>
+                        <div class="soft-skill-tag scroll-reveal">
+                            <span class="skill-dot"></span> Curiosité
+                        </div>
+                        <div class="soft-skill-tag scroll-reveal">
+                            <span class="skill-dot"></span> Autonomie
+                        </div>
+                        <div class="soft-skill-tag scroll-reveal">
+                            <span class="skill-dot"></span> Sens de l'organisation
+                        </div>
+                        <div class="soft-skill-tag scroll-reveal">
+                            <span class="skill-dot"></span> Résolution de problèmes
+                        </div>
+                        <div class="soft-skill-tag scroll-reveal">
+                            <span class="skill-dot"></span> Apprentissage rapide
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <h2 class="section-title">Compétences Techniques</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <!-- Skill Categories Grid -->
+                <div class="skills-grid">
+                    <!-- Frontend -->
+                    <div class="skill-category-card scroll-reveal">
+                        <div class="category-header">
+                            <div class="cat-icon front">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                            </div>
+                            <h3>Frontend</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><span class="tech-indicator html"></span> HTML5</li>
+                            <li><span class="tech-indicator css"></span> CSS3</li>
+                            <li><span class="tech-indicator js"></span> JavaScript</li>
+                            <li><span class="tech-indicator ts"></span> TypeScript</li>
+                            <li><span class="tech-indicator react"></span> React</li>
+                            <li><span class="tech-indicator react-native"></span> React Native</li>
+                            <li><span class="tech-indicator tailwind"></span> Tailwind CSS</li>
+                        </ul>
+                    </div>
+
+                    <!-- Backend -->
+                    <div class="skill-category-card scroll-reveal">
+                        <div class="category-header">
+                            <div class="cat-icon back">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+                            </div>
+                            <h3>Backend & Mobile</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><span class="tech-indicator node"></span> Node.js</li>
+                            <li><span class="tech-indicator express"></span> Express.js</li>
+                            <li><span class="tech-indicator api"></span> API REST</li>
+                            <li><span class="tech-indicator react-native"></span> React Native (Mobile)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Databases -->
+                    <div class="skill-category-card scroll-reveal">
+                        <div class="category-header">
+                            <div class="cat-icon db">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path></svg>
+                            </div>
+                            <h3>Bases de données</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><span class="tech-indicator mysql"></span> MySQL</li>
+                            <li><span class="tech-indicator postgres"></span> PostgreSQL</li>
+                            <li><span class="tech-indicator firebase"></span> Firebase</li>
+                            <li><span class="tech-indicator mongo"></span> MongoDB</li>
+                        </ul>
+                    </div>
+
+                    <!-- UI/UX & Tools -->
+                    <div class="skill-category-card scroll-reveal">
+                        <div class="category-header">
+                            <div class="cat-icon design-tools">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"></path><path d="M12 17C14.7614 17 17 14.7614 17 12C17 9.23858 14.7614 7 12 7C9.23858 7 7 9.23858 7 12C7 14.7614 9.23858 17 12 17Z"></path><path d="M12 14C13.1046 14 14 13.1046 14 12C14 10.8954 13.1046 10 12 10C10.8954 10 10 10.8954 10 12C10 13.1046 10.8954 14 12 14Z"></path></svg>
+                            </div>
+                            <h3>UI/UX & Outils</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><span class="tech-indicator figma"></span> Figma</li>
+                            <li><span class="tech-indicator responsive"></span> Responsive Design</li>
+                            <li><span class="tech-indicator wireframe"></span> Prototypage & Wireframing</li>
+                            <li><span class="tech-indicator git"></span> Git & GitHub</li>
+                            <li><span class="tech-indicator vscode"></span> VS Code</li>
+                            <li><span class="tech-indicator postman"></span> Postman</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <h2 class="section-title">Mes Projets</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1: Ndjan-Soko -->
+                    <div class="project-card scroll-reveal">
+                        <div class="project-tag-container">
+                            <span class="project-tag main-project-tag">Projet Principal</span>
+                        </div>
+                        <div class="project-header">
+                            <h3 class="project-name">Ndjan-Soko <span class="project-subtitle">(Le Pont du Marché)</span></h3>
+                            <p class="project-desc">
+                                Plateforme numérique innovante qui connecte les producteurs agricoles aux marchés urbains du Cameroun grâce à un système intelligent de transport et de logistique.
+                            </p>
+                        </div>
+                        <div class="project-body">
+                            <h4>Fonctionnalités clés :</h4>
+                            <div class="features-grid">
+                                <span class="feature-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg> Gestion producteurs, transporteurs & commerçants</span>
+                                <span class="feature-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg> Authentification par rôles & sécurité</span>
+                                <span class="feature-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg> Paiement sécurisé & commandes</span>
+                                <span class="feature-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg> Géolocalisation GPS & Suivi livraisons</span>
+                                <span class="feature-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg> Intelligence Artificielle & Dashboard</span>
+                                <span class="feature-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg> Notifications & Interface Web/Mobile</span>
+                            </div>
+                            
+                            <h4>Technologies :</h4>
+                            <div class="tech-tags">
+                                <span>React Native</span>
+                                <span>React</span>
+                                <span>Node.js</span>
+                                <span>Express</span>
+                                <span>MySQL</span>
+                                <span>Firebase</span>
+                                <span>API REST</span>
+                            </div>
+                        </div>
+                        <div class="project-footer">
+                            <span class="project-link-mock">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                Plateforme logistique intelligente
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: USD.Pro -->
+                    <div class="project-card scroll-reveal">
+                        <div class="project-tag-container">
+                            <span class="project-tag">E-Commerce</span>
+                        </div>
+                        <div class="project-header">
+                            <h3 class="project-name">USD.Pro</h3>
+                            <p class="project-desc">
+                                Plateforme e-commerce moderne avec interface utilisateur fluide côté client et un tableau de bord administrateur robuste.
+                            </p>
+                        </div>
+                        <div class="project-body">
+                            <h4>Fonctionnalités clés :</h4>
+                            <div class="features-grid">
+                                <span class="feature-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg> Catalogue produits complet</span>
+                                <span class="feature-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg> Authentification & Profils utilisateurs</span>
+                                <span class="feature-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg> Gestion des commandes clients</span>
+                                <span class="feature-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg> Tableau de bord Administrateur</span>
+                                <span class="feature-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg> Statistiques & Graphiques</span>
+                                <span class="feature-item"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg> Design 100% responsive</span>
+                            </div>
+                            
+                            <h4>Technologies :</h4>
+                            <div class="tech-tags">
+                                <span>React</span>
+                                <span>Node.js</span>
+                                <span>Express</span>
+                                <span>MongoDB</span>
+                                <span>CSS3 Custom</span>
+                                <span>API REST</span>
+                            </div>
+                        </div>
+                        <div class="project-footer">
+                            <span class="project-link-mock">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                Solution E-Commerce
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Formation & Langues -->
+        <section id="formation" class="formation-section section-padding">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <h2 class="section-title">Formation & Profil</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="formation-grid">
+                    <!-- Timeline Académique -->
+                    <div class="formation-timeline scroll-reveal">
+                        <h3 class="subsection-title">Cursus Académique</h3>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-date">En cours</span>
+                                    <h4>Bachelor 2 Informatique</h4>
+                                    <p class="timeline-institution">KEYCE Academy (KEYCE Informatique & IA)</p>
+                                    <p class="timeline-desc">Spécialisation dans les technologies du web, du mobile et de l'intelligence artificielle. Apprentissage théorique et pratique approfondi des algorithmes, structures de données et génie logiciel.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Langues & Intérêts -->
+                    <div class="formation-details scroll-reveal">
+                        <div class="details-card languages-card">
+                            <h3 class="subsection-title">Langues</h3>
+                            <div class="language-progress">
+                                <div class="lang-item">
+                                    <div class="lang-info">
+                                        <span>Français</span>
+                                        <strong>Courant</strong>
+                                    </div>
+                                    <div class="progress-bar-container">
+                                        <div class="progress-bar" style="width: 100%;"></div>
+                                    </div>
+                                </div>
+                                <div class="lang-item">
+                                    <div class="lang-info">
+                                        <span>Anglais</span>
+                                        <strong>Intermédiaire</strong>
+                                    </div>
+                                    <div class="progress-bar-container">
+                                        <div class="progress-bar" style="width: 65%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="details-card interests-card section-margin-small">
+                            <h3 class="subsection-title">Centres d'intérêt</h3>
+                            <div class="interests-grid">
+                                <div class="interest-tag"><span class="interest-icon">💻</span> Développement Web</div>
+                                <div class="interest-tag"><span class="interest-icon">📱</span> Développement Mobile</div>
+                                <div class="interest-tag"><span class="interest-icon">🤖</span> Intelligence Artificielle</div>
+                                <div class="interest-tag"><span class="interest-icon">🎨</span> UI/UX Design</div>
+                                <div class="interest-tag"><span class="interest-icon">🚀</span> Entrepreneuriat</div>
+                                <div class="interest-tag"><span class="interest-icon">🔌</span> Nouvelles technologies</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Internship (Recherche de Stage) -->
+        <section id="internship" class="internship-section section-padding">
+            <div class="container">
+                <div class="internship-card scroll-reveal">
+                    <div class="internship-badge-accent">STAGE</div>
+                    <h2 class="internship-title">Je recherche actuellement un stage.</h2>
+                    <p class="internship-text">
+                        Je suis motivé, rigoureux et prêt à intégrer une équipe dynamique afin d'acquérir une expérience professionnelle tout en apportant mes compétences techniques et ma motivation au service de vos projets.
+                    </p>
+                    <div class="internship-actions">
+                        <button id="download-cv-btn" class="btn btn-primary btn-large">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                            Télécharger mon CV
+                        </button>
+                        <a href="#contact" class="btn btn-outline btn-large">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            Me contacter
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <h2 class="section-title">Contact</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Infos de contact -->
+                    <div class="contact-info-card scroll-reveal">
+                        <h3>Coordonnées</h3>
+                        <p class="contact-subtitle">N'hésitez pas à me contacter. Je répondrai dans les plus brefs délais.</p>
+                        
+                        <div class="info-list">
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                </div>
+                                <div class="info-text">
+                                    <span>Email</span>
+                                    <a href="mailto:epolegeorgesroland@gmail.com">epolegeorgesroland@gmail.com</a>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                                </div>
+                                <div class="info-text">
+                                    <span>Téléphone</span>
+                                    <a href="tel:+237674500040">+237 674 50 00 40</a>
+                                    <a href="tel:+237697870633">+237 697 87 06 33</a>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </div>
+                                <div class="info-text">
+                                    <span>Localisation</span>
+                                    <p>Yaoundé, Cameroun</p>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                                </div>
+                                <div class="info-text">
+                                    <span>GitHub</span>
+                                    <a href="https://github.com/georges-roland" target="_blank" rel="noopener noreferrer">github.com/georges-roland</a>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2h-8a2 2 0 0 0-2 2v7H4v-7a6 6 0 0 1 6-6h6z"></path><circle cx="12" cy="4" r="2"></circle></svg>
+                                </div>
+                                <div class="info-text">
+                                    <span>LinkedIn</span>
+                                    <a href="https://www.linkedin.com/in/georges-roland-epole-ewane-a058a0355" target="_blank" rel="noopener noreferrer">linkedin.com/in/georges-roland</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Formulaire de contact -->
+                    <div class="contact-form-card scroll-reveal">
+                        <h3>Envoyer un message</h3>
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label for="name">Nom complet</label>
+                                <input type="text" id="name" required placeholder="Votre nom">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Adresse Email</label>
+                                <input type="email" id="email" required placeholder="nom@exemple.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" rows="5" required placeholder="Votre message pour Epole Ewane..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-submit">
+                                <span>Envoyer le Message</span>
+                                <svg class="submit-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="footer-logo"><span class="logo-dot"></span> Georges Roland</a>
+                <p>Développeur Full Stack Junior spécialisé en applications mobiles, web et solutions d'intelligence artificielle.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <a href="#about">À propos</a>
+                <a href="#skills">Compétences</a>
+                <a href="#projects">Projets</a>
+                <a href="#internship">Recherche Stage</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="footer-social">
+                <h4>Réseaux</h4>
+                <a href="https://github.com/georges-roland" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="mailto:epolegeorgesroland@gmail.com">Email Direct</a>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Epole Ewane Georges Roland. Tous droits réservés.</p>
+            <p class="design-credit">Inspiré par les standards de design d'Apple, Vercel, et Stripe.</p>
+        </div>
+    </footer>
+
+    <!-- Toast Notification (Glassmorphic) -->
+    <div id="toast" class="toast hidden">
+        <div class="toast-content">
+            <div class="toast-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </div>
+            <div class="toast-message">
+                <h4>Message envoyé !</h4>
+                <p>Merci, je vous répondrai très prochainement.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- CV Modal for visual interactive preview -->
+    <div id="cv-modal" class="cv-modal hidden">
+        <div class="cv-modal-content">
+            <button class="cv-modal-close" aria-label="Fermer">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+            <div id="cv-printable" class="cv-document">
+                <!-- Header -->
+                <div class="cv-header">
+                    <div>
+                        <div class="cv-header-text">
+                            <h1>Epole Ewane Georges Roland</h1>
+                            <h2>Développeur Full Stack Junior | Étudiant Bachelor 2</h2>
+                            <p class="cv-subtitle">Apprenant motivé et polyvalent, passionné par le développement web, la création de logiciels et la conception de jeux vidéo.</p>
+                        </div>
+                        <div class="cv-contact-box">
+                            <p><strong>Email :</strong> epolegeorgesroland@gmail.com</p>
+                            <p><strong>Tél :</strong> +237 674500040 / +237 697870633</p>
+                            <p><strong>Lieu :</strong> Yaoundé, Cameroun</p>
+                            <p><strong>GitHub :</strong> github.com/georges-roland</p>
+                            <p><strong>LinkedIn :</strong> linkedin.com/in/georges-roland</p>
+                        </div>
+                    </div>
+                    <div class="cv-profile-photo">
+                        <img src="assets/profile_photo.jpg" alt="Photo de profil CV" onerror="this.src='assets/profile_avatar.svg'">
+                    </div>
+                </div>
+
+                <hr class="cv-divider">
+
+                <!-- Main Grid -->
+                <div class="cv-main-grid">
+                    <div class="cv-col-left">
+                        <div class="cv-section">
+                            <h3>Formation</h3>
+                            <div class="cv-item">
+                                <h4>Licence 2 Informatique</h4>
+                                <p class="cv-item-sub">KEYCE Informatique et IA | 2026</p>
+                                <p class="cv-item-details">Poursuite de la licence en informatique avec une spécialisation en développement web et intelligence artificielle.</p>
+                            </div>
+                            <div class="cv-item">
+                                <h4>Licence 1 Informatique</h4>
+                                <p class="cv-item-sub">KEYCE Informatique et IA | 2025</p>
+                                <p class="cv-item-details">Études fondamentales en algorithmique, programmation et bases de données.</p>
+                            </div>
+                            <div class="cv-item">
+                                <h4>GCE Advanced Level</h4>
+                                <p class="cv-item-sub">St Thomas Comprehensive High School | 2024</p>
+                            </div>
+                            <div class="cv-item">
+                                <h4>GCE Ordinary Level</h4>
+                                <p class="cv-item-sub">St Thomas Comprehensive High School | 2022</p>
+                            </div>
+                        </div>
+
+                        <div class="cv-section">
+                            <h3>Compétences</h3>
+                            <p>C, C#, Java, JavaScript, Python, SQL, Git, CCNA</p>
+                        </div>
+
+                        <div class="cv-section">
+                            <h3>Soft Skills & Intérêts</h3>
+                            <p><strong>Qualités :</strong> Résolution de problèmes complexes, Travail en équipe, Capacité d'adaptation</p>
+                            <p><strong>Langues :</strong> Français (courant), Anglais (courant)</p>
+                            <p><strong>Loisirs :</strong> Trading, Gaming, Sport, Cinéma, Séries, Animes</p>
+                        </div>
+                    </div>
+
+                    <div class="cv-col-right">
+                        <div class="cv-section">
+                            <h3>Projets Académiques & Personnels</h3>
+                            <div class="cv-item">
+                                <h4>MOVIN</h4>
+                                <p class="cv-item-sub">Plateforme de Gestion de Transitaires (Coutier)</p>
+                                <p class="cv-item-details">Conception et développement d'un site suivi avec application de réservation et gestion de transitaires pour le transport de marchandises entre villes et pays.</p>
+                            </div>
+                            <div class="cv-item">
+                                <h4>CHICRUSH</h4>
+                                <p class="cv-item-sub">Site E-commerce</p>
+                                <p class="cv-item-details">Conception et développement d'un site web proposant des produits mode et accessoires avec expérience utilisateur responsive.</p>
+                            </div>
+                            <div class="cv-item">
+                                <h4>Application de Gestion & Transports Interurbains</h4>
+                                <p class="cv-item-sub">Modélisation complète avec Power AMC</p>
+                                <p class="cv-item-details">Application de gestion et de transports interurbains modélisée et conçue avec Power AMC.</p>
+                            </div>
+                            <div class="cv-item">
+                                <h4>RS_PLANNER</h4>
+                                <p class="cv-item-sub">Déchets (Application Console)</p>
+                                <p class="cv-item-details">Modélisation, conception et développement d'une application de gestion des déchets en console.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cv-footer-actions">
+                    <p class="cv-tip">Appuyez sur Ctrl+P ou le bouton Imprimer pour sauvegarder en PDF</p>
+                    <button onclick="window.print()" class="btn btn-primary btn-print">Imprimer / PDF</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts JS -->
+    <script src="script.js" defer></script>
+</body>
+</html>
